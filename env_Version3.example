@@ -1,0 +1,3 @@
+# Example environment variables
+AGENT_DEBUG=true
+AGENT_API_KEY=your-key-here
